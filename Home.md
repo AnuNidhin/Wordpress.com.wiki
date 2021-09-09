@@ -31,6 +31,8 @@
 ![Blog Information](https://github.com/AnuNidhin/Wordpress.com/blob/main/Manage%20ur%20site.png)
 
 
+* Customize **site set up **
+
 
 
 
