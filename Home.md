@@ -16,6 +16,9 @@
 ![Domain](https://github.com/AnuNidhin/Wordpress.com/blob/main/choose%20a%20domain%20new.png)
 
 
+* Choose **skip purchase**
+
+
 
 
 * Enter your blog information
