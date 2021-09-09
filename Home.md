@@ -19,8 +19,10 @@
 * Choose **skip purchase**
 
 
-
+![Skip purchase](https://github.com/AnuNidhin/Wordpress.com/blob/main/skip%20purchase.png)
 
 * Enter your blog information
+
+
 
 
