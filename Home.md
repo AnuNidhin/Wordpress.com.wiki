@@ -21,9 +21,11 @@
 
 ![Skip purchase](https://github.com/AnuNidhin/Wordpress.com/blob/main/skip%20purchase.png)
 
+*  Choose **name for your site** 
 
-* Enter your **blog information**
 
+
+* **Manage your site** 
 
 ![Blog Information](https://github.com/AnuNidhin/Wordpress.com/blob/main/Manage%20ur%20site.png)
 
@@ -32,3 +34,4 @@
 
 
 
+Customizing WordPress with add-ons and extensions
