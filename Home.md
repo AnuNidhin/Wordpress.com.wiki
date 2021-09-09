@@ -23,6 +23,7 @@
 
 *  Choose **name for your site** 
 
+![Name your site](https://github.com/AnuNidhin/Wordpress.com/blob/main/Name%20ur%20site.png)
 
 
 * **Manage your site** 
