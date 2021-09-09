@@ -21,7 +21,13 @@
 
 ![Skip purchase](https://github.com/AnuNidhin/Wordpress.com/blob/main/skip%20purchase.png)
 
-* Enter your blog information
+
+* Enter your **blog information**
+
+
+![Blog Information](https://github.com/AnuNidhin/Wordpress.com/blob/main/Manage%20ur%20site.png)
+
+
 
 
 
