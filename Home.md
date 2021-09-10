@@ -33,12 +33,13 @@ To answer **What will your site be about?**, enter words or phrases separated by
 ![Blog Information](https://github.com/AnuNidhin/Wordpress.com/blob/main/Manage%20ur%20site.png)
 
 
-* Customize **site set up **
-
-To this, you can answer in whatever way that applies to you. Maybe you're making it to promote your business or portfolio, or maybe it's just to share your views with the world.
+* Customize **site set up**
 
 
 
+![Site setup](https://github.com/AnuNidhin/Wordpress.com/blob/main/Site%20setup.png)
 
 
 Customizing WordPress with add-ons and extensions
+
+To this, you can answer in whatever way that applies to you. Maybe you're making it to promote your business or portfolio, or maybe it's just to share your views with the world.
