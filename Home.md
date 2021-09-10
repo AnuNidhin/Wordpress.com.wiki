@@ -7,6 +7,7 @@
 ![Start your website](https://github.com/AnuNidhin/Wordpress.com/blob/main/Start%20your%20website.png)
 
 * **Sign up** for a free WordPress.com account
+
 Enter a valid email address that hasn't already been used for a WordPress account.
 After finishing filling out the text boxes, select **Create your account**.
 
@@ -15,15 +16,9 @@ After finishing filling out the text boxes, select **Create your account**.
 
 * Choose a **domain name** for your blog
 
-Enter whatever you want to use as your blog's URL.
+Enter whatever you want to use as your blog's URL. Pick the **free** option with the **Select** button, then click **Start with Free** on the following page to see your new blog.
 
 ![Domain](https://github.com/AnuNidhin/Wordpress.com/blob/main/choose%20a%20domain%20new.png)
-
-
-* Choose **skip purchase**
-
-
-![Skip purchase](https://github.com/AnuNidhin/Wordpress.com/blob/main/skip%20purchase.png)
 
 *  Choose **name for your site** 
 
@@ -32,10 +27,15 @@ Enter whatever you want to use as your blog's URL.
 
 * **Manage your site** 
 
+Enter your blog information. Make it reflect the blog's content but also make it interesting and unique.
+To answer **What will your site be about?**, enter words or phrases separated by commas. For example, **home, kids, family, travel**.
+
 ![Blog Information](https://github.com/AnuNidhin/Wordpress.com/blob/main/Manage%20ur%20site.png)
 
 
 * Customize **site set up **
+
+To this, you can answer in whatever way that applies to you. Maybe you're making it to promote your business or portfolio, or maybe it's just to share your views with the world.
 
 
 
